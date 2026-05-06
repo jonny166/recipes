@@ -4,3 +4,4 @@
 * Lime
 * Salt
 ## Instructions
+Dump salt into a bowl.
